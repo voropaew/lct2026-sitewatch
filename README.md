@@ -3,11 +3,11 @@
 $${\Large\color{red}\textsf{Презентация — в файле ПРЕЗЕНТАЦИЯ.pptx}}$$
 
 <p align="center">
-  <a href="https://github.com/zabojeb/lct2026-sitewatch/raw/main/%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pptx"><img src="docs/presentation/cover.jpg" width="820" alt="Презентация SiteWatch — скачать ПРЕЗЕНТАЦИЯ.pptx"></a>
+  <a href="https://github.com/voropaew/lct2026-sitewatch/raw/main/%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pptx"><img src="docs/presentation/cover.jpg" width="820" alt="Презентация SiteWatch — скачать ПРЕЗЕНТАЦИЯ.pptx"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/zabojeb/lct2026-sitewatch/raw/main/%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pptx"><b>Скачать ПРЕЗЕНТАЦИЯ.pptx</b></a> · <a href="%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pptx">файл в репозитории</a> · <a href="%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pdf">PDF для просмотра в браузере</a><br>
+  <a href="https://github.com/voropaew/lct2026-sitewatch/raw/main/%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pptx"><b>Скачать ПРЕЗЕНТАЦИЯ.pptx</b></a> · <a href="%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pptx">файл в репозитории</a> · <a href="%D0%9F%D0%A0%D0%95%D0%97%D0%95%D0%9D%D0%A2%D0%90%D0%A6%D0%98%D0%AF.pdf">PDF для просмотра в браузере</a><br>
   31 слайд · команда «feel the h-index» · ЛЦТ 2026, задача ДГП Москвы
 </p>
 
